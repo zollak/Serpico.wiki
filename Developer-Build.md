@@ -1,4 +1,4 @@
-_**Note: This documentation is out of date, you should follow [Docker installation](https://github.com/SerpicoProject/Serpico/wiki/Running-Serpico-From-Docker) to get started**_
+_**Note: This documentation is out of date, you should follow [Docker installation](https://github.com/zollak/Serpico/wiki/Running-Serpico-From-Docker) to get started**_
 
 ### Building Serpico
 

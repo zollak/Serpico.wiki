@@ -4,7 +4,7 @@
 
 3. Clone the project
   ```
-  git clone https://github.com/SerpicoProject/Serpico.git
+  git clone https://github.com/zollak/Serpico.git
   ```
 
 4. Change directory and modify the Gemfile

@@ -119,7 +119,7 @@ __¥__ - End if statement
 
 ### String Comparison
 
-__√__ - String Comparison Operator. Detail here: https://github.com/SerpicoProject/Serpico/wiki/Parsing-by-Assessment-Type-or-Performing-a-String-Comparison-in-a-Report
+__√__ - String Comparison Operator. Detail here: https://github.com/zollak/Serpico/wiki/Parsing-by-Assessment-Type-or-Performing-a-String-Comparison-in-a-Report
 
 ### Inserting Screenshots
 __ツ__ - Inserts uploaded screenshot. If you uploaded an attachment named "logo.png", you can write ツlogo.pngツ in your report, and the screenshot will be inserted.

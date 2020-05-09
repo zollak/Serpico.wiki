@@ -2,7 +2,7 @@
 
 Plug-ins are a lightweight means of prototyping functionality or accessing data installed in Serpico.
 
-The officially supported plug-ins are in the [SerpicoPlugins](https://github.com/SerpicoProject/SerpicoPlugins) project. The [wiki for this project](https://github.com/SerpicoProject/SerpicoPlugins/wiki/Main-Page) has up to date documentation. 
+The officially supported plug-ins are in the [SerpicoPlugins](https://github.com/zollak/SerpicoPlugins) project. The [wiki for this project](https://github.com/zollak/SerpicoPlugins/wiki/Main-Page) has up to date documentation. 
 
 # Installation
 
@@ -15,7 +15,7 @@ If you have installed Serpico via GitHub then the easiest way to install plug-in
 Plug-ins must be installed in a directory called 'plugins' in the root directory.
 [from the root directory of Serpico, e.g. /home/egon/Serpico/]
 ```
-git clone https://github.com/SerpicoProject/SerpicoPlugins.git plugins
+git clone https://github.com/zollak/SerpicoPlugins.git plugins
 ```
 - Enable the plugins you want in 
 ```
@@ -38,8 +38,8 @@ ruby scripts/give_plugin_access.rb administrator_username
 A zip file must contain a single plug-in. For example, to zip up the "ExtraFindings" plugin and install you would:
 
 ```
-git clone https://github.com/SerpicoProject/SerpicoPlugins.git
-cd SerpicoProject/ExtraFindings
+git clone https://github.com/zollak/SerpicoPlugins.git
+cd zollak/ExtraFindings
 zip -r extra.zip *
 ```
 
