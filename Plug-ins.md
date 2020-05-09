@@ -39,7 +39,7 @@ A zip file must contain a single plug-in. For example, to zip up the "ExtraFindi
 
 ```
 git clone https://github.com/zollak/SerpicoPlugins.git
-cd zollak/ExtraFindings
+cd SerpicoPlugins/ExtraFindings
 zip -r extra.zip *
 ```
 
